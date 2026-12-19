@@ -26,27 +26,40 @@
   --hcb-marsh-dark:#22463c;
   --hcb-peach:#f2b8a0;
   --hcb-blush:#fbeee8;
-  --hcb-sand:#f7f3ec;
+  --hcb-line:#e5eae8;
+  --hcb-mist:#f3f7f5;
   --hcb-muted:#5d6a6b;
+  --hcb-dots:radial-gradient(rgba(242,184,160,.45) 1.2px,transparent 1.3px);
 }
 body{font-family:'Inter',system-ui,sans-serif;color:var(--hcb-ink);background:#fff;line-height:1.65}
 h1,h2,h3,.hcb-serif,.navbar-brand{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.01em}
 a{color:var(--hcb-marsh)}
 a:hover{color:var(--hcb-marsh-dark)}
-.hcb-nav{background:rgba(255,255,255,.96);border-bottom:1px solid #ece6dd;backdrop-filter:blur(6px)}
+.hcb-nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--hcb-line);backdrop-filter:blur(6px)}
 .hcb-nav .navbar-brand{color:var(--hcb-marsh);font-size:1.35rem}
 .hcb-nav .nav-link{color:var(--hcb-ink);font-weight:500;font-size:.95rem}
 .hcb-nav .nav-link.active,.hcb-nav .nav-link:hover{color:var(--hcb-marsh)}
-.hcb-hero{background:linear-gradient(135deg,var(--hcb-blush),var(--hcb-sand));border-bottom:1px solid #efe4d9}
-.hcb-hero-home{background:linear-gradient(135deg,#fbe3d8 0%,var(--hcb-sand) 55%,#e4efe9 100%)}
+/* Photo hero: bachelorette7.png behind a dark overlay, text + photo on top */
+.hcb-hero{
+  background-color:var(--hcb-ink);
+  background-image:
+    linear-gradient(100deg,rgba(31,42,43,.82) 0%,rgba(31,42,43,.6) 50%,rgba(31,42,43,.35) 100%),
+    url("/images/bachelorette8.png");
+  background-size:cover;
+  background-position:center;
+  color:#fff
+}
+.hcb-hero h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hcb-hero .lead{color:rgba(255,255,255,.92)}
+.hcb-hero .hcb-hero-img{border:4px solid #fff;box-shadow:0 1rem 2rem rgba(0,0,0,.35)}
 .hcb-hero-home .py-5{padding-top:4rem!important;padding-bottom:4rem!important}
 .hcb-hero-img{width:100%;max-width:420px;aspect-ratio:4/3;object-fit:cover;border-radius:1rem;box-shadow:0 .75rem 1.5rem rgba(31,42,43,.1)}
 .breadcrumb a{color:var(--hcb-muted);text-decoration:none}
 
 /* Uniform, compact cards */
-.hcb-card{border:1px solid #ece6dd;border-radius:.85rem;overflow:hidden;transition:transform .15s,box-shadow .15s;max-width:340px;margin-inline:auto;width:100%}
+.hcb-card{border:1px solid var(--hcb-line);border-radius:.85rem;overflow:hidden;transition:transform .15s,box-shadow .15s;max-width:340px;margin-inline:auto;width:100%}
 .hcb-card:hover{transform:translateY(-3px);box-shadow:0 .75rem 1.5rem rgba(31,42,43,.08)}
-.hcb-card-img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--hcb-sand);display:block}
+.hcb-card-img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#fff;display:block}
 .hcb-card .card-body{padding:.9rem 1rem 1rem}
 .hcb-card h3{font-size:1.05rem;margin-bottom:.35rem}
 .hcb-card .card-text{font-size:.9rem;line-height:1.5;color:var(--hcb-muted);margin-bottom:0}
@@ -54,7 +67,7 @@ a:hover{color:var(--hcb-marsh-dark)}
 .hcb-vibe{color:var(--hcb-ink)}
 
 /* Entertainment feature card */
-.hcb-feature{max-width:none;border-color:#f0d3c6;background:var(--hcb-blush)}
+.hcb-feature{max-width:none;border-color:#f0d3c6;background-color:#fff;background-image:var(--hcb-dots);background-size:16px 16px}
 .hcb-feature .hcb-feature-img{width:100%;height:100%;min-height:200px;object-fit:cover;display:block}
 .hcb-feature h3{font-size:1.35rem}
 .hcb-feature .card-text{font-size:.95rem;color:var(--hcb-ink)}
@@ -65,12 +78,12 @@ a:hover{color:var(--hcb-marsh-dark)}
 .hcb-article p{margin-bottom:1.1rem}
 
 .card-link{color:var(--hcb-marsh);font-weight:600;text-decoration:none}
-.hcb-note{background:var(--hcb-sand);border-radius:1rem;border:1px solid #ece6dd}
+.hcb-note{background:#fff;border-radius:1rem;border:1px solid var(--hcb-line);border-left:4px solid var(--hcb-marsh)}
 .hcb-alert{background:var(--hcb-blush);border:1px solid #f0d3c6;color:var(--hcb-ink)}
 .hcb-cta{background:var(--hcb-marsh);color:#fff;border-radius:1rem;padding:2rem}
 .hcb-cta a{color:#fff;font-weight:600}
-.hcb-related{background:var(--hcb-sand);border:1px solid #ece6dd;border-radius:.75rem;padding:1rem 1.1rem;text-decoration:none;color:var(--hcb-ink);font-weight:600}
-.hcb-related:hover{background:var(--hcb-blush)}
+.hcb-related{background:#fff;border:1px solid var(--hcb-line);border-radius:.75rem;padding:1rem 1.1rem;text-decoration:none;color:var(--hcb-ink);font-weight:600}
+.hcb-related:hover{background:var(--hcb-mist)}
 .hcb-kicker{color:var(--hcb-marsh);letter-spacing:.06em}
 .hcb-btn{background:var(--hcb-marsh);color:#fff;border-radius:2rem;padding:.6rem 1.6rem}
 .hcb-btn:hover{background:var(--hcb-marsh-dark);color:#fff}
@@ -127,10 +140,10 @@ a:hover{color:var(--hcb-marsh-dark)}
       <div class="py-5 row align-items-center g-4">
         <div class="col-lg-7">
           <h1 class="display-5">Charleston Bachelorette Guide for the Whole Weekend</h1>
-          <p class="lead">The perfect guide for bachelorette party Charlesotn SC including Harbor boat days, three beach towns, long King Street brunches and rooftop nights. Here is how to fill Friday through Sunday without overbooking the bride.</p>
+          <p class="lead">The perfect guide for bachelorette party Charleston SC including Harbor boat days, three beach towns, long King Street brunches and rooftop nights. Here is how to fill Friday through Sunday without overbooking the bride.</p>
         </div>
         <div class="col-lg-5 text-center">
-          <img src="/images/bach1.png" class="hcb-hero-img" alt="Bachelorette group celebrating in Charleston, SC">
+          <img src="/images/bachelorette5.png" class="hcb-hero-img" alt="Bachelorette group celebrating in Charleston, SC">
         </div>
       </div>
     </div>
