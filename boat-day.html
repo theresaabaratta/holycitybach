@@ -3,77 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Charleston Bachelorette Boat Day: Party Boats, Sails &amp; Sandbars | Holy City Bach</title>
-  <meta name="description" content="Plan a bachelorette boat day in Charleston: BYOB party catamarans, sunset sails, Folly Beach tiki cruises, self-drive rentals and the dockside bars worth tying up at.">
+  <title>Charleston Bachelorette Boat Day: Party Boats, Folly Beach Charters &amp; Sails | Holy City Bach</title>
+  <meta name="description" content="Book a Charleston bachelorette boat day: BYOB party catamarans, sunset sails, every Folly Beach charter and tiki boat, self-drive rentals and dockside bars to tie up at.">
   <link rel="canonical" href="https://holycitybach.com/boat-day.html">
-
-  <meta property="og:title" content="Charleston Bachelorette Boat Day | Holy City Bach">
-  <meta property="og:description" content="Party catamarans, sunset sails, tiki boats and dock-and-dine stops for a Charleston bachelorette weekend.">
+  <meta name="robots" content="index, follow">
   <meta property="og:type" content="article">
+  <meta property="og:title" content="Charleston Bachelorette Boat Day | Holy City Bach">
+  <meta property="og:description" content="Party catamarans, sunset sails, Folly Beach charters and dock-and-dine stops for a Charleston bachelorette weekend.">
   <meta property="og:url" content="https://holycitybach.com/boat-day.html">
-
+  <meta property="og:site_name" content="Holy City Bach">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <style>
-    :root {
-      --harbor: #13324a;
-      --marsh: #4f7a6b;
-      --sand: #f7f1e8;
-      --blush: #e8a5a0;
-      --ink: #22262b;
-    }
-    body { font-family: 'Inter', sans-serif; color: var(--ink); background: #fff; line-height: 1.75; }
-    h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--harbor); }
-    a { color: var(--marsh); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
-    a:hover { color: var(--harbor); }
-    .navbar { background: var(--harbor); }
-    .navbar a { text-decoration: none; }
-    .hero {
-      background: linear-gradient(rgba(19,50,74,.72), rgba(19,50,74,.72)),
-                  url('images/charleston-harbor-boat.jpg') center/cover no-repeat;
-      color: #fff; padding: 6rem 0 5rem;
-    }
-    .hero h1 { color: #fff; font-size: clamp(2rem, 5vw, 3.25rem); }
-    .hero p { font-size: 1.15rem; max-width: 640px; opacity: .92; }
-    .article { max-width: 760px; }
-    .article h2 { margin-top: 3rem; font-size: 1.85rem; }
-    .article p { font-size: 1.05rem; }
-    .tip {
-      background: var(--sand); border-left: 4px solid var(--blush);
-      padding: 1.25rem 1.5rem; border-radius: 4px; margin: 2rem 0;
-    }
-    .more-ideas { background: var(--sand); }
-    .more-ideas a { display: inline-block; margin: .25rem .75rem .25rem 0; }
-    footer { background: var(--harbor); color: rgba(255,255,255,.8); }
-    footer a { color: #fff; }
-  </style>
+:root{
+  --hcb-ink:#1f2a2b;
+  --hcb-marsh:#2f5d50;
+  --hcb-marsh-dark:#22463c;
+  --hcb-peach:#f2b8a0;
+  --hcb-blush:#fbeee8;
+  --hcb-line:#e5eae8;
+  --hcb-mist:#f3f7f5;
+  --hcb-muted:#5d6a6b;
+  --hcb-dots:radial-gradient(rgba(242,184,160,.45) 1.2px,transparent 1.3px);
+}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--hcb-ink);background:#fff;line-height:1.65}
+h1,h2,h3,.hcb-serif,.navbar-brand{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.01em}
+a{color:var(--hcb-marsh)}
+a:hover{color:var(--hcb-marsh-dark)}
+.hcb-nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--hcb-line);backdrop-filter:blur(6px)}
+.hcb-nav .navbar-brand{color:var(--hcb-marsh);font-size:1.35rem}
+.hcb-nav .nav-link{color:var(--hcb-ink);font-weight:500;font-size:.95rem}
+.hcb-nav .nav-link.active,.hcb-nav .nav-link:hover{color:var(--hcb-marsh)}
+/* Hero: no photo on this page, solid marsh-to-ink gradient */
+.hcb-hero{
+  background-color:var(--hcb-ink);
+  background-image:linear-gradient(120deg,var(--hcb-ink) 0%,var(--hcb-marsh-dark) 100%);
+  background-size:cover;
+  background-position:center;
+  color:#fff
+}
+.hcb-hero h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hcb-hero .lead{color:rgba(255,255,255,.92)}
+.hcb-hero .breadcrumb a{color:rgba(255,255,255,.85);text-decoration:none}
+.hcb-hero .breadcrumb a:hover{color:#fff;text-decoration:underline}
+.hcb-hero .breadcrumb-item.active{color:#fff}
+.hcb-hero .breadcrumb-item+.breadcrumb-item::before{color:rgba(255,255,255,.6)}
+.hcb-hero-img{width:100%;max-width:420px;aspect-ratio:4/3;object-fit:cover;border-radius:1rem;border:4px solid #fff;box-shadow:0 1rem 2rem rgba(0,0,0,.35)}
+.breadcrumb a{color:var(--hcb-muted);text-decoration:none}
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        "headline": "Charleston Bachelorette Boat Day: Party Boats, Sails & Sandbars",
-        "description": "Where to book a bachelorette boat day in Charleston, SC — party catamarans, sunset sails, Folly Beach tiki cruises, self-drive rentals and dockside stops.",
-        "url": "https://holycitybach.com/boat-day.html",
-        "publisher": { "@type": "Organization", "name": "Holy City Bach", "url": "https://holycitybach.com/" },
-        "about": { "@type": "Place", "name": "Charleston, South Carolina" }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://holycitybach.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Boat Day", "item": "https://holycitybach.com/boat-day.html" }
-        ]
-      }
-    ]
-  }
-  </script>
+/* Uniform, compact cards */
+.hcb-card{border:1px solid var(--hcb-line);border-radius:.85rem;overflow:hidden;transition:transform .15s,box-shadow .15s;max-width:340px;margin-inline:auto;width:100%}
+.hcb-card .card-body{padding:.9rem 1rem 1rem}
+.hcb-card h3{font-size:1.05rem;margin-bottom:.35rem}
+.hcb-card .card-text{font-size:.9rem;line-height:1.5;color:var(--hcb-muted);margin-bottom:.5rem}
+.hcb-card .badge{font-size:.7rem}
+.hcb-card:hover{transform:translateY(-3px);box-shadow:0 .75rem 1.5rem rgba(31,42,43,.08)}
+.hcb-card-img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#fff;display:block}
+.hcb-vibe{color:var(--hcb-ink)}
+.hcb-photo{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--hcb-peach),var(--hcb-marsh));color:#fff;font-size:2.75rem}
+.hcb-photo-lg{border-radius:1rem;font-size:4rem}
+
+/* Article sections */
+.hcb-article{max-width:760px}
+.hcb-article h2{margin-bottom:1rem}
+.hcb-article p{margin-bottom:1.1rem}
+.hcb-town-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:1rem;background:var(--hcb-mist);border:1px solid var(--hcb-line);display:block}
+.hcb-section-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:.85rem;background:var(--hcb-mist);border:1px solid var(--hcb-line);display:block;margin:0 0 1.25rem}
+
+.card-link{color:var(--hcb-marsh);font-weight:600;text-decoration:none}
+.hcb-note{background:#fff;border-radius:1rem;border:1px solid var(--hcb-line);border-left:4px solid var(--hcb-marsh)}
+.hcb-alert{background:#fff;background-image:var(--hcb-dots);background-size:16px 16px;border:1px solid #f0d3c6;color:var(--hcb-ink)}
+.hcb-cta{background:var(--hcb-marsh);color:#fff;border-radius:1rem;padding:2rem}
+.hcb-cta a{color:#fff;font-weight:600}
+.hcb-related{background:#fff;border:1px solid var(--hcb-line);border-radius:.75rem;padding:1rem 1.1rem;text-decoration:none;color:var(--hcb-ink);font-weight:600}
+.hcb-related:hover{background:var(--hcb-mist)}
+.hcb-kicker{color:var(--hcb-marsh);letter-spacing:.06em}
+.hcb-day{background:var(--hcb-marsh);color:#fff;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:1.1rem}
+.hcb-time{min-width:3.5rem;font-weight:600;color:var(--hcb-marsh)}
+.hcb-timeline{border-left:3px solid var(--hcb-peach);padding-left:1.5rem}
+.hcb-step{position:relative;margin-bottom:2rem}
+.hcb-step::before{content:"";position:absolute;left:-2.05rem;top:.3rem;width:1rem;height:1rem;border-radius:50%;background:var(--hcb-marsh);border:3px solid #fff}
+.hcb-btn{background:var(--hcb-marsh);color:#fff;border-radius:2rem;padding:.6rem 1.6rem}
+.hcb-btn:hover{background:var(--hcb-marsh-dark);color:#fff}
+.hcb-footer{background:var(--hcb-ink);color:#d7dddd}
+.hcb-footer a{color:#fff;text-decoration:none}
+.hcb-footer a:hover{text-decoration:underline}
+.hcb-footer hr{border-color:#3a4748}
+  </style>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Charleston Bachelorette Boat Day: Party Boats, Folly Beach Charters and Sails",
+      "description": "Where to book a bachelorette boat day in Charleston, SC: party catamarans, sunset sails, Folly Beach charters and tiki boats, self-drive rentals and dockside stops.",
+      "url": "https://holycitybach.com/boat-day.html",
+      "dateModified": "2026-12-18",
+      "author": {"@type": "Organization", "name": "Holy City Bach"},
+      "publisher": {"@type": "Organization", "name": "Holy City Bach"},
+      "isPartOf": {"@id": "https://holycitybach.com/#website"},
+      "about": {"@type": "Place", "name": "Charleston, South Carolina"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://holycitybach.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Boat Day", "item": "https://holycitybach.com/boat-day.html"}
+      ]
+    }
+  ]
+}</script>
 </head>
 <body>
-
+  <a class="visually-hidden-focusable" href="#main">Skip to content</a>
   <nav class="navbar navbar-expand-lg hcb-nav sticky-top">
     <div class="container">
       <a class="navbar-brand" href="index.html"><i class="bi bi-flower1"></i> Holy City Bach</a>
@@ -81,73 +128,95 @@
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="nav">
-        <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="things-to-do.html">Things To Do</a></li><li class="nav-item"><a class="nav-link" href="boat-day.html">Boat Day</a></li><li class="nav-item"><a class="nav-link" href="beaches.html">Beaches</a></li><li class="nav-item"><a class="nav-link" href="nightlife.html">Nightlife</a></li><li class="nav-item"><a class="nav-link" href="brunch.html">Brunch</a></li><li class="nav-item"><a class="nav-link" href="itinerary.html">Itinerary</a></li><li class="nav-item"><a class="nav-link" href="planning.html">Planning</a></li></ul>
+        <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="things-to-do.html">Things To Do</a></li><li class="nav-item"><a class="nav-link active" href="boat-day.html" aria-current="page">Boat Day</a></li><li class="nav-item"><a class="nav-link" href="beaches.html">Beaches</a></li><li class="nav-item"><a class="nav-link" href="nightlife.html">Nightlife</a></li><li class="nav-item"><a class="nav-link" href="brunch.html">Brunch</a></li><li class="nav-item"><a class="nav-link" href="itinerary.html">Itinerary</a></li><li class="nav-item"><a class="nav-link" href="planning.html">Planning</a></li></ul>
       </div>
     </div>
   </nav>
 
-
-  <header class="hero">
+  <header class="hcb-hero">
     <div class="container">
-      <h1>The Charleston Bachelorette Boat Day</h1>
-      <p>Harbor views, a sandbar stop, your own playlist and a cooler you packed yourselves. Here's how to plan the afternoon most groups call the best part of the weekend.</p>
+      <nav aria-label="breadcrumb" class="pt-3">
+        <ol class="breadcrumb small mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Boat Day</li>
+        </ol>
+      </nav>
+      <div class="py-5">
+        <h1 class="display-5">Charleston Bachelorette Boat Day Guide</h1>
+        <p class="lead col-lg-8">Party catamarans, sunset sails, Folly Beach tiki boats and sandbar charters. Here is every way to get the group on the water, and how to pick the right boat.</p>
+      </div>
     </div>
   </header>
 
-  <main class="container py-5">
-    <article class="article mx-auto">
+  <main id="main" class="container py-5">
 
-      <p>A day on the water does what a bar crawl can't: it gets the whole group in one place, away from King Street crowds, with the skyline, Fort Sumter and the Ravenel Bridge sliding by while somebody's maid of honor runs the aux. Charleston's harbor, creeks and barrier islands give you three distinct ways to do it — a big party catamaran, a slower sail, or a small boat that drops you on a beach — and the right pick mostly comes down to group size and how loud you want the afternoon to be.</p>
+      <section class="mb-5 hcb-article">
+        <p>A day on the water is the one booking almost every <a href="index.html">bachelorette party</a> in Charleston makes. It gets the whole group together with the skyline and Fort Sumter sliding by. Pick a party catamaran, a slower sail or a small captained boat that drops you on a sandbar, based on group size and where you are staying.</p>
+      </section>
 
-      <h2>Party Catamarans for Big Groups</h2>
+      <section class="mb-5 hcb-article">
+        <h2 class="h3">Party catamarans for big groups</h2>
+        <p>For twenty or more, <a href="https://charlestonpartycat.com/" target="_blank" rel="noopener">Charleston Party Cat</a> is the starting point. Its BYOB boats run from Karaoke Cat for about 19 to the 55-foot Lux Cat for up to 45, with two- or three-hour cruises, and the shared Disco Darty suits smaller crews.</p>
+        <p>For 10 to 14, <a href="https://holycityboattours.com/" target="_blank" rel="noopener">Holy City Boat Tours</a> runs private charters from Ashley Marina, priced by the boat so the split is easy. Prime weekends book months ahead.</p>
+      </section>
 
-      <p>If your crew is pushing twenty or more, <a href="https://charlestonpartycat.com/" target="_blank" rel="noopener">Charleston Party Cat</a> is the obvious starting point. The original Party Cat was custom built for exactly this, carries up to 40 guests, and is BYOB with a shaded roof, plenty of cooler space and a sound system you control. Pick the two-hour harbor cruise if you just want to dance past downtown, or the three-hour beach bash, which adds an island stop for swimming. Their larger Lux Cat handles up to 45 with two restrooms, and the Karaoke Cat is a smaller option for about 19 people who would rather sing than swim.</p>
+      <section class="mb-5 hcb-article">
+        <h2 class="h3">Sunset sails and slower afternoons</h2>
+        <p>The <a href="https://palmettobreeze.com/" target="_blank" rel="noopener">Palmetto Breeze</a> is a 100-passenger sailing catamaran on Shem Creek, voted the best sunset and cocktail boat. Downtown at the City Marina on Lockwood Drive, <a href="https://charlestonsailingcharters.com/" target="_blank" rel="noopener">Charleston Sailing Charters</a> runs the 18-passenger Serendipity, next door to the private <a href="https://www.charlestonyachtclub.com/" target="_blank" rel="noopener">Charleston Yacht Club</a>, a members-only club founded in 1934.</p>
+        <p><a href="https://omsailingcharters.com/" target="_blank" rel="noopener">OM Sailing Charters</a> gives up to twelve a private 43-foot catamaran at Patriots Point. For ticketed trips, try <a href="https://charlestonharbortours.com/" target="_blank" rel="noopener">Charleston Harbor Tours</a> or the tall ship <a href="https://www.schoonerpride.com/" target="_blank" rel="noopener">Schooner Pride</a>.</p>
+      </section>
 
-      <p>For a group in the 10-to-14 range that wants a little more structure, <a href="https://holycityboattours.com/" target="_blank" rel="noopener">Holy City Boat Tours</a> runs private charters out of Ashley Marina on Lockwood Drive. They price by the boat rather than per person, which makes the split easy, and reviewers regularly mention dock stops at waterfront restaurants on the longer trips. Book early — their prime weekend slots go months out.</p>
+      <section class="mb-5 hcb-article" id="folly-beach-boats">
+        <h2 class="h3">Folly Beach boat charters and tiki boats</h2>
+        <p>Folly charters leave from the Center Street boat landing, Sunset Cay Marina or Mariners Cay Marina, heading for dolphins, sandbars and the <a href="https://savethelight.org/" target="_blank" rel="noopener">Morris Island Lighthouse</a>.</p>
+        <p>For a party boat, book <a href="https://follytiki.com/" target="_blank" rel="noopener">Folly Tiki Boat</a> or <a href="https://www.seaslifeforgood.com/" target="_blank" rel="noopener">Seas Life Sailing Charters</a> from Center Street, <a href="https://www.getmyboat.com/trips/VYm74b7N/" target="_blank" rel="noopener">Tideline Tours</a> for bachelorette groups up to 18, or <a href="https://www.getmyboat.com/trips/WYbjZzBY" target="_blank" rel="noopener">Folly Charters</a> for sandbar booze cruises.</p>
+        <p><a href="https://getmyboat.com/trips/2aM5LnVa" target="_blank" rel="noopener">Sail Folly</a> and <a href="https://boatbooker.com/destinations/region/us/folly-island" target="_blank" rel="noopener">Water Music Charters</a> offer private sails. For dolphins and the lighthouse, try <a href="https://charleston.com/businesses/flipper-finders" target="_blank" rel="noopener">Flipper Finders</a>, <a href="https://www.expedia.com/things-to-do/folly-beach-dolphin-viewing-boat-excursion-and-estuary-tour.a46537311.activity-details" target="_blank" rel="noopener">Castaway Island Excursions</a> or <a href="https://www.travelocity.com/things-to-do/folly-river-morris-island-dolphin-and-exploration-adventure.a47496068.activity-details" target="_blank" rel="noopener">Captain D</a>.</p>
+        <p>Private six-person boats include <a href="https://boatbooker.com/charters/view/41926" target="_blank" rel="noopener">Absolute Reel Screamer Charters</a>, <a href="https://www.travelocity.ca/things-to-do/charleston-dolphin-and-eco-boat-tour.a46192750.activity-details" target="_blank" rel="noopener">Morris Island Charters</a>, <a href="https://boatbooker.com/destinations/region/us/folly-island" target="_blank" rel="noopener">Lighthouse Creek Charters and Morris Island Tours</a>, plus dozens of captains on <a href="https://www.getmyboat.com/boat-rental/Folly-Beach--SC--United-States/" target="_blank" rel="noopener">Getmyboat</a>. Finish with oysters at <a href="https://bowensislandrestaurant.com/" target="_blank" rel="noopener">Bowen's Island Restaurant</a>.</p>
+        <p>Inshore fishing runs from the same landing with <a href="https://fishingbooker.com/charters/view/34527" target="_blank" rel="noopener">Drumroll</a>, <a href="https://fishingbooker.com/charters/view/2653" target="_blank" rel="noopener">Atlantic Breeze</a>, <a href="https://fishingbooker.com/charters/view/22572" target="_blank" rel="noopener">Folly Beach Fishing</a>, <a href="https://fishingbooker.com/charters/view/24658" target="_blank" rel="noopener">Hook 1</a>, <a href="https://fishingbooker.com/charters/view/50770" target="_blank" rel="noopener">Southern Fishing</a>, <a href="https://fishingbooker.com/charters/view/39775" target="_blank" rel="noopener">Crosby Coastal</a>, <a href="https://fishingbooker.com/charters/view/16039" target="_blank" rel="noopener">Write Off The Rip</a> and <a href="https://fishingbooker.com/charters/view/41694" target="_blank" rel="noopener">Lowcountry Lazy</a>.</p>
+      </section>
 
-      <h2>Sunset Sails and Slower Afternoons</h2>
+      <section class="mb-5 hcb-article">
+        <h2 class="h3">Driving your own boat</h2>
+        <p><a href="https://shemcreekboatrentals.com/" target="_blank" rel="noopener">Shem Creek Boat Rentals</a> is the cheapest way onto the water, and <a href="https://coastalexpeditions.com/" target="_blank" rel="noopener">Coastal Expeditions</a> rents kayaks and paddleboards. Under <a href="https://dnr.sc.gov/education/boated.html" target="_blank" rel="noopener">South Carolina law</a>, drivers born after July 1, 2007 need a boater education course or a rental safety certificate, and whoever drives stays off the drinks.</p>
+        <div class="alert hcb-alert small mt-4"><i class="bi bi-info-circle"></i> <strong>Know before you go:</strong> book a Coast Guard-licensed operator, confirm the meeting spot, pack cans instead of glass and check for a required gratuity before you split the cost.</div>
+      </section>
 
-      <p>Not every bride wants a floating dance floor. A catamaran sail swaps the bass for quiet, stable decks and the kind of golden-hour photos that end up framed. <a href="https://charlestonsailingcharters.com/" target="_blank" rel="noopener">Charleston Sailing Charters</a> runs the 55-foot Palmetto Breeze out of Shem Creek, which Mount Pleasant Magazine readers voted both best party boat and best sunset boat, plus Serendipity, an 18-passenger luxury cat that departs downtown. The Palmetto Breeze's Sunday mimosa brunch sail is a smart recovery move after a big Saturday night.</p>
+      <section class="mb-5 hcb-article">
+        <h2 class="h3">Where to tie up for drinks and food</h2>
+        <p>On Shem Creek, <a href="https://redsicehouse.com/" target="_blank" rel="noopener">Red's Ice House</a> has a dock bar and rooftop, and <a href="https://saltwatercowboys.com/" target="_blank" rel="noopener">Saltwater Cowboys</a> has a big deck among the shrimp boats. Near Isle of Palms, <a href="https://boathouserestaurants.com/" target="_blank" rel="noopener">The Boathouse at Breach Inlet</a> has its own dock.</p>
+      </section>
 
-      <p>Smaller groups can have a whole sailboat to themselves on <a href="https://omsailingcharters.com/" target="_blank" rel="noopener">OM Sailing Charters</a>, a 43-foot Leopard catamaran docked at Patriots Point. Charters are built for six, with room for up to twelve at a small per-head add-on, and bachelorette groups in their reviews keep calling it the highlight of the trip. For a classic ticketed cruise instead of a private boat, <a href="https://charlestonharbortours.com/" target="_blank" rel="noopener">Charleston Harbor Tours</a> runs daily harbor and sunset trips that work well for a mixed-age group or a welcome-night outing.</p>
+      <section class="my-5">
+        <h2 class="h4 mb-3">Keep planning</h2>
+        <div class="row g-3"><div class="col-sm-6 col-lg-3"><a class="hcb-related d-block h-100" href="things-to-do.html">Things To Do<i class="bi bi-chevron-right float-end"></i></a></div><div class="col-sm-6 col-lg-3"><a class="hcb-related d-block h-100" href="beaches.html">Beaches<i class="bi bi-chevron-right float-end"></i></a></div><div class="col-sm-6 col-lg-3"><a class="hcb-related d-block h-100" href="nightlife.html">Nightlife<i class="bi bi-chevron-right float-end"></i></a></div><div class="col-sm-6 col-lg-3"><a class="hcb-related d-block h-100" href="brunch.html">Brunch<i class="bi bi-chevron-right float-end"></i></a></div></div>
+      </section>
 
-      <h2>Tiki Boats and Sandbars Off Folly</h2>
-
-      <p>Staying on Folly Beach? Skip the drive into town and leave from the Folly Beach boat landing at the foot of the bridge. <a href="https://follytiki.com/" target="_blank" rel="noopener">Folly Tiki Boat</a> runs BYOB thatched-roof cruises through the creeks behind the island, with dolphins almost guaranteed and an adults-only after-sunset trip that suits a bach group perfectly. Out here the draw is landing on an empty stretch of sand, swimming, and cruising by the <a href="https://savethelight.org/" target="_blank" rel="noopener">Morris Island Lighthouse</a>, which you can only really appreciate from the water. Afterward, <a href="https://bowensislandrestaurant.com/" target="_blank" rel="noopener">Bowen's Island Restaurant</a> is the low-key oyster spot locals send everyone to.</p>
-
-      <h2>Driving Your Own Boat</h2>
-
-      <p>For a smaller, confident group, renting a deck boat or center console is the cheapest way onto the water and gives you total control of the route. <a href="https://shemcreekboatrentals.com/" target="_blank" rel="noopener">Shem Creek Boat Rentals</a> on Seafood Drive puts you right at the mouth of the harbor, and <a href="https://coastalexpeditions.com/" target="_blank" rel="noopener">Coastal Expeditions</a> nearby handles kayaks and paddleboards if half the group wants something calmer. One rule to know: anyone born after July 1, 2007 needs a South Carolina boater education card to drive a motorized rental, and whoever is at the wheel should stay off the drinks. If nobody wants that job, book a captained boat instead.</p>
-
-      <div class="tip">
-        <strong>Know before you go:</strong> Shem Creek's public dock gets jammed on summer weekends, and Mount Pleasant has stepped up enforcement against unlicensed charters. Book with an established, Coast Guard–licensed operator, ask exactly where you meet, and bring cash for the crew's tip. Most boats ban red wine and glass, so pack cans.
-      </div>
-
-      <h2>Where to Tie Up for Drinks and Food</h2>
-
-      <p>Half the fun of a Shem Creek departure is that the restaurants are built for boats. <a href="https://redsicehouse.com/" target="_blank" rel="noopener">Red's Ice House</a> started as a shrimp dock and still has a dock bar you can pull right up to, with a rooftop deck for sunset. Next door, <a href="https://saltwatercowboys.com/" target="_blank" rel="noopener">Saltwater Cowboys</a> has a big outdoor deck among the shrimp boats, and Water's Edge, which caters the Palmetto Breeze, is the dressier option for a post-sail dinner. Heading toward Isle of Palms instead? <a href="https://boathouserestaurants.com/" target="_blank" rel="noopener">The Boathouse at Breach Inlet</a> has its own dock on the Intracoastal.</p>
-
-      <h2>How to Plan the Day</h2>
-
-      <p>Book the boat first and build the weekend around it — good captains fill up early, especially April through October. Saturday afternoon is peak demand; a Friday sunset sail or a Sunday brunch cruise is easier to get and often cheaper. Plan on two hours if you just want the harbor, three if you want a beach stop. Coordinate matching swimsuits or captain hats ahead of time, freeze water bottles to double as ice, and keep the rest of the day light. Nobody wants a fancy dinner reservation forty minutes after stepping off a boat.</p>
-
-    </article>
   </main>
 
-  <section class="more-ideas py-5">
-    <div class="container article mx-auto">
-      <h2 class="h3 mt-0">More Charleston Bachelorette Ideas</h2>
-      <p class="mb-0">Pair your boat day with the rest of the weekend — see the full list of <a href="/">Charleston bachelorette activities and ideas</a> on the Holy City Bach homepage.</p>
-    </div>
-  </section>
-
-  <footer class="py-4">
-    <div class="container text-center small">
-      <p class="mb-1"><a href="/">Holy City Bach</a> — Charleston, SC bachelorette ideas</p>
-      <p class="mb-0">Independent guide. Not affiliated with the businesses listed; confirm details directly before booking.</p>
+  <footer class="hcb-footer">
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <p class="h5 hcb-serif"><i class="bi bi-flower1"></i> Holy City Bach</p>
+          <p class="small mb-0">Independent ideas and planning notes for bachelorette weekends in Charleston, South Carolina. Not affiliated with any business listed on this site.</p>
+        </div>
+        <div class="col-6 col-lg-4">
+          <p class="fw-semibold small text-uppercase">Ideas</p>
+          <ul class="list-unstyled small"><li><a href="things-to-do.html">Things To Do</a></li><li><a href="boat-day.html">Boat Day</a></li><li><a href="beaches.html">Beaches</a></li><li><a href="nightlife.html">Nightlife</a></li><li><a href="brunch.html">Brunch</a></li><li><a href="itinerary.html">Itinerary</a></li><li><a href="planning.html">Planning</a></li></ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <p class="fw-semibold small text-uppercase">Site</p>
+          <ul class="list-unstyled small">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr>
+      <p class="small mb-0">&copy; 2026 Holy City Bach. Charleston, SC.</p>
     </div>
   </footer>
-
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Charleston Bachelorette Brunch Ideas & Spots | Holy City Bach</title>
-  <meta name="description" content="Charleston bachelorette brunch ideas: mimosa brunches, Southern classics, show brunches, coffee mornings and private chef brunch at your rental.">
+  <title>Charleston Bachelorette Brunch Spots: 5 Group-Friendly Picks | Holy City Bach</title>
+  <meta name="description" content="Five Charleston bachelorette brunch spots for groups: Poogan&#x27;s Porch, Millers All Day, Sweet Palm Cafe, a Market Street drag brunch and a Sunday mimosa sail.">
   <link rel="canonical" href="https://holycitybach.com/brunch.html">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Charleston Bachelorette Brunch Ideas &amp; Spots | Holy City Bach">
-  <meta property="og:description" content="Charleston bachelorette brunch ideas: mimosa brunches, Southern classics, show brunches, coffee mornings and private chef brunch at your rental.">
+  <meta property="og:title" content="Charleston Bachelorette Brunch Spots: 5 Group-Friendly Picks | Holy City Bach">
+  <meta property="og:description" content="Five Charleston bachelorette brunch spots for groups: Poogan&#x27;s Porch, Millers All Day, Sweet Palm Cafe, a Market Street drag brunch and a Sunday mimosa sail.">
   <meta property="og:url" content="https://holycitybach.com/brunch.html">
   <meta property="og:site_name" content="Holy City Bach">
   <meta name="twitter:card" content="summary_large_image">
@@ -26,33 +26,64 @@
   --hcb-marsh-dark:#22463c;
   --hcb-peach:#f2b8a0;
   --hcb-blush:#fbeee8;
-  --hcb-sand:#f7f3ec;
+  --hcb-line:#e5eae8;
+  --hcb-mist:#f3f7f5;
   --hcb-muted:#5d6a6b;
+  --hcb-dots:radial-gradient(rgba(242,184,160,.45) 1.2px,transparent 1.3px);
 }
 body{font-family:'Inter',system-ui,sans-serif;color:var(--hcb-ink);background:#fff;line-height:1.65}
 h1,h2,h3,.hcb-serif,.navbar-brand{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.01em}
 a{color:var(--hcb-marsh)}
 a:hover{color:var(--hcb-marsh-dark)}
-.hcb-nav{background:rgba(255,255,255,.96);border-bottom:1px solid #ece6dd;backdrop-filter:blur(6px)}
+.hcb-nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--hcb-line);backdrop-filter:blur(6px)}
 .hcb-nav .navbar-brand{color:var(--hcb-marsh);font-size:1.35rem}
 .hcb-nav .nav-link{color:var(--hcb-ink);font-weight:500;font-size:.95rem}
 .hcb-nav .nav-link.active,.hcb-nav .nav-link:hover{color:var(--hcb-marsh)}
-.hcb-hero{background:linear-gradient(135deg,var(--hcb-blush),var(--hcb-sand));border-bottom:1px solid #efe4d9}
-.hcb-hero-home{background:linear-gradient(135deg,#fbe3d8 0%,var(--hcb-sand) 55%,#e4efe9 100%)}
-.hcb-hero-home .py-5{padding-top:5rem!important;padding-bottom:5rem!important}
+/* Photo hero: background photo behind a dark overlay, text on top */
+.hcb-hero{
+  background-color:var(--hcb-ink);
+  background-image:
+    linear-gradient(100deg,rgba(31,42,43,.82) 0%,rgba(31,42,43,.6) 50%,rgba(31,42,43,.35) 100%),
+    url("/images/southern-food.png");
+  background-size:cover;
+  background-position:center;
+  color:#fff
+}
+.hcb-hero h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hcb-hero .lead{color:rgba(255,255,255,.92)}
+.hcb-hero .breadcrumb a{color:rgba(255,255,255,.85);text-decoration:none}
+.hcb-hero .breadcrumb a:hover{color:#fff;text-decoration:underline}
+.hcb-hero .breadcrumb-item.active{color:#fff}
+.hcb-hero .breadcrumb-item+.breadcrumb-item::before{color:rgba(255,255,255,.6)}
+.hcb-hero-img{width:100%;max-width:420px;aspect-ratio:4/3;object-fit:cover;border-radius:1rem;border:4px solid #fff;box-shadow:0 1rem 2rem rgba(0,0,0,.35)}
 .breadcrumb a{color:var(--hcb-muted);text-decoration:none}
-.hcb-card{border:1px solid #ece6dd;border-radius:1rem;overflow:hidden;transition:transform .15s,box-shadow .15s}
+
+/* Uniform, compact cards */
+.hcb-card{border:1px solid var(--hcb-line);border-radius:.85rem;overflow:hidden;transition:transform .15s,box-shadow .15s;max-width:340px;margin-inline:auto;width:100%}
+.hcb-card .card-body{padding:.9rem 1rem 1rem}
+.hcb-card h3{font-size:1.05rem;margin-bottom:.35rem}
+.hcb-card .card-text{font-size:.9rem;line-height:1.5;color:var(--hcb-muted);margin-bottom:.5rem}
+.hcb-card .badge{font-size:.7rem}
 .hcb-card:hover{transform:translateY(-3px);box-shadow:0 .75rem 1.5rem rgba(31,42,43,.08)}
+.hcb-card-img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#fff;display:block}
 .hcb-vibe{color:var(--hcb-ink)}
-.hcb-photo{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--hcb-peach),#e9d3c3 50%,#bcd3c8);color:#fff;font-size:2.75rem}
+.hcb-photo{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--hcb-peach),var(--hcb-marsh));color:#fff;font-size:2.75rem}
 .hcb-photo-lg{border-radius:1rem;font-size:4rem}
+
+/* Article sections */
+.hcb-article{max-width:760px}
+.hcb-article h2{margin-bottom:1rem}
+.hcb-article p{margin-bottom:1.1rem}
+.hcb-town-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:1rem;background:var(--hcb-mist);border:1px solid var(--hcb-line);display:block}
+.hcb-section-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:.85rem;background:var(--hcb-mist);border:1px solid var(--hcb-line);display:block;margin:0 0 1.25rem}
+
 .card-link{color:var(--hcb-marsh);font-weight:600;text-decoration:none}
-.hcb-note{background:var(--hcb-sand);border-radius:1rem;border:1px solid #ece6dd}
-.hcb-alert{background:var(--hcb-blush);border:1px solid #f0d3c6;color:var(--hcb-ink)}
+.hcb-note{background:#fff;border-radius:1rem;border:1px solid var(--hcb-line);border-left:4px solid var(--hcb-marsh)}
+.hcb-alert{background:#fff;background-image:var(--hcb-dots);background-size:16px 16px;border:1px solid #f0d3c6;color:var(--hcb-ink)}
 .hcb-cta{background:var(--hcb-marsh);color:#fff;border-radius:1rem;padding:2rem}
 .hcb-cta a{color:#fff;font-weight:600}
-.hcb-related{background:var(--hcb-sand);border:1px solid #ece6dd;border-radius:.75rem;padding:1rem 1.1rem;text-decoration:none;color:var(--hcb-ink);font-weight:600}
-.hcb-related:hover{background:var(--hcb-blush)}
+.hcb-related{background:#fff;border:1px solid var(--hcb-line);border-radius:.75rem;padding:1rem 1.1rem;text-decoration:none;color:var(--hcb-ink);font-weight:600}
+.hcb-related:hover{background:var(--hcb-mist)}
 .hcb-kicker{color:var(--hcb-marsh);letter-spacing:.06em}
 .hcb-day{background:var(--hcb-marsh);color:#fff;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:1.1rem}
 .hcb-time{min-width:3.5rem;font-weight:600;color:var(--hcb-marsh)}
@@ -65,48 +96,28 @@ a:hover{color:var(--hcb-marsh-dark)}
 .hcb-footer a{color:#fff;text-decoration:none}
 .hcb-footer a:hover{text-decoration:underline}
 .hcb-footer hr{border-color:#3a4748}
-/* NEW: real place cards */
-.hcb-place-img{aspect-ratio:16/10;object-fit:cover;width:100%;background:linear-gradient(135deg,var(--hcb-peach),#e9d3c3 50%,#bcd3c8)}
-.hcb-place .card-text a{font-weight:600}
-.hcb-place .hcb-addr{color:var(--hcb-muted);font-size:.85rem}
+.hcb-pick{border-top:1px solid var(--hcb-line);padding-top:1.5rem;margin-top:1.5rem}
+.hcb-pick .hcb-addr{color:var(--hcb-muted);font-size:.9rem;margin-bottom:.5rem}
   </style>
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Charleston Bachelorette Brunch Ideas",
-      "description": "Charleston bachelorette brunch ideas: mimosa brunches, Southern classics, show brunches, coffee mornings and private chef brunch at your rental.",
+      "headline": "Charleston Bachelorette Brunch Spots: 5 Group-Friendly Picks",
+      "description": "Five Charleston bachelorette brunch spots for groups: Poogan's Porch, Millers All Day, Sweet Palm Cafe, a Market Street drag brunch and a Sunday mimosa sail.",
       "url": "https://holycitybach.com/brunch.html",
       "datePublished": "2026-10-10",
-      "dateModified": "2026-10-10",
-      "author": {
-        "@type": "Organization",
-        "name": "Holy City Bach"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Holy City Bach"
-      },
-      "isPartOf": {
-        "@id": "https://holycitybach.com/#website"
-      }
+      "dateModified": "2026-12-18",
+      "author": {"@type": "Organization", "name": "Holy City Bach"},
+      "publisher": {"@type": "Organization", "name": "Holy City Bach"},
+      "isPartOf": {"@id": "https://holycitybach.com/#website"}
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://holycitybach.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Brunch",
-          "item": "https://holycitybach.com/brunch.html"
-        }
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://holycitybach.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Brunch", "item": "https://holycitybach.com/brunch.html"}
       ]
     }
   ]
@@ -135,169 +146,57 @@ a:hover{color:var(--hcb-marsh-dark)}
         </ol>
       </nav>
       <div class="py-5">
-        <h1 class="display-5">Charleston Bachelorette Brunch Ideas</h1>
-        <p class="lead col-lg-8">Brunch is practically a sport in Charleston. Here are the formats that work best for a bachelorette group.</p>
+        <h1 class="display-5">Charleston Bachelorette Brunch Spots</h1>
+        <p class="lead col-lg-8">Five brunch picks that handle a bachelorette group well, from a Southern porch table to a drag show and a mimosa sail on the harbor.</p>
       </div>
     </div>
   </header>
 
   <main id="main" class="container py-5">
 
-      <section class="mb-5">
-        <p>Saturday or Sunday brunch is often the most relaxed meal of the weekend and the one with the best photos. Charleston kitchens lean on Lowcountry staples like shrimp and grits, biscuits and fried green tomatoes, and plenty of places pour mimosas by the carafe.</p>
-      </section>
+      <article class="hcb-article mx-auto">
 
-      <section class="mb-5">
-        <h2 class="h3 mb-4">Brunch formats</h2>
-        <div class="row g-4">
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Mimosa Brunch"> -->
-            <div class="hcb-photo"><i class="bi bi-cup-straw"></i></div>
-            <div class="card-body">
-              <span class="badge rounded-pill text-bg-light mb-2">Most popular</span>
-              <h3 class="h5 card-title">Mimosa Brunch</h3>
-              <p class="card-text">Carafes of mimosas and a long table. Book early, as weekend group tables go fast.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Southern Classics"> -->
-            <div class="hcb-photo"><i class="bi bi-egg"></i></div>
-            <div class="card-body">
-              
-              <h3 class="h5 card-title">Southern Classics</h3>
-              <p class="card-text">Shrimp and grits, chicken and biscuits, fried green tomatoes. The Charleston brunch menu.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Show Brunch"> -->
-            <div class="hcb-photo"><i class="bi bi-mic"></i></div>
-            <div class="card-body">
-              
-              <h3 class="h5 card-title">Show Brunch</h3>
-              <p class="card-text">A brunch with a performance built in. Ask about group packages and bride call-outs.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Private Chef at the Rental"> -->
-            <div class="hcb-photo"><i class="bi bi-house"></i></div>
-            <div class="card-body">
-              
-              <h3 class="h5 card-title">Private Chef at the Rental</h3>
-              <p class="card-text">Brunch comes to you. Great the morning after the big night.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Coffee Shop Morning"> -->
-            <div class="hcb-photo"><i class="bi bi-cup-hot"></i></div>
-            <div class="card-body">
-              
-              <h3 class="h5 card-title">Coffee Shop Morning</h3>
-              <p class="card-text">A lighter start at a local cafe before a boat or beach day.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Garden or Patio Brunch"> -->
-            <div class="hcb-photo"><i class="bi bi-flower1"></i></div>
-            <div class="card-body">
-              
-              <h3 class="h5 card-title">Garden or Patio Brunch</h3>
-              <p class="card-text">Courtyard tables and outdoor patios make for the prettiest photos.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div></div>
-      </section>
+        <p>Brunch is the meal where a <a href="index.html">Charleston bachelorette party</a> slows down, gets dressed up and takes the group photo everyone will post. Lowcountry kitchens lean on shrimp and grits, biscuits and fried green tomatoes, and weekend tables downtown fill fast, so plan brunch the same way you plan the boat: pick the spot early, reserve for the whole group and build the rest of the day around it. These five cover the main styles, from a classic sit-down meal to a show and a morning on the water.</p>
 
-      <!-- NEW SECTION: real brunch spots -->
-      <section class="mb-5">
-        <h2 class="h3 mb-2">Where to brunch</h2>
-        <p class="mb-4">These are the spots and services that fit a bachelorette crew, from a sit-down Southern table to a mimosa sail and a chef who comes to the house.</p>
-        <div class="row g-4">
+        <h2 class="h3 mt-5">Five brunch picks for the group</h2>
 
-          <div class="col-md-6">
-            <article class="card h-100 hcb-card hcb-place">
-              <img src="/images/poogan-porch.png" class="hcb-place-img" alt="Two-story porch of the Victorian house at Poogan's Porch on Queen Street, Charleston" loading="lazy">
-              <div class="card-body">
-                <span class="badge rounded-pill text-bg-light mb-2">Southern classic</span>
-                <h3 class="h5 card-title">Poogan's Porch</h3>
-                <p class="hcb-addr mb-2">72 Queen St, Charleston</p>
-                <p class="card-text"><a href="https://poogansporch.com/" target="_blank" rel="noopener">Poogan's Porch</a> has served Lowcountry cooking out of an 1891 Victorian house since 1976, with porch tables on two floors. Brunch runs Saturday as well as Sunday, which makes it one of the few classic downtown spots that works before a Saturday boat or beach day. Order the biscuits, pimento cheese fritters and shrimp and grits, and ask your server about the house ghost. Parties of six to ten book easily; bigger groups should call ahead.</p>
-              </div>
-            </article>
-          </div>
+        <section class="hcb-pick">
+          <h3 class="h4">1. Poogan's Porch</h3>
+          <p class="hcb-addr">72 Queen St, downtown Charleston</p>
+          <p><a href="https://www.poogansporch.com/" target="_blank" rel="noopener">Poogan's Porch</a> has served Lowcountry cooking out of a restored Victorian house since 1976, and it is the classic pick when the bride wants a proper Southern brunch. The restaurant now serves brunch every day from 9 a.m. to 3 p.m., so it works on a Friday arrival morning as well as the weekend. Order the award-winning shrimp and grits, the buttermilk biscuits and the pimento cheese fritters, and ask the server about the house ghost. Private dining rooms fit groups from 10 to about 110, which makes it one of the easiest downtown spots for a big crew. Park at the county garage at 85 Queen Street across the road.</p>
+        </section>
 
-          <div class="col-md-6">
-            <article class="card h-100 hcb-card hcb-place">
-              <img src="/images/sweet-palm.png" class="hcb-place-img" alt="Lattes, croissants and cinnamon rolls at Sweet Palm Coffee on King Street, Charleston" loading="lazy">
-              <div class="card-body">
-                <span class="badge rounded-pill text-bg-light mb-2">Coffee morning</span>
-                <h3 class="h5 card-title">Sweet Palm Coffee &amp; Food</h3>
-                <p class="hcb-addr mb-2">471 King St, Charleston</p>
-                <p class="card-text">For a lighter start, <a href="https://sweetpalmcoffee.com/" target="_blank" rel="noopener">Sweet Palm Coffee &amp; Food</a> sits on King Street a short walk from Marion Square. It's a food-first cafe, so the group can split yogurt bowls, house-made cinnamon rolls and croissants while everyone picks a signature latte, a dirty chai or a matcha. Sending one person ahead? Order from the <a href="https://www.toasttab.com/local/order/sweetpalmcoffee" target="_blank" rel="noopener">online menu</a> and grab chicken caesar wraps for the cooler before heading to the marina.</p>
-              </div>
-            </article>
-          </div>
+        <section class="hcb-pick">
+          <h3 class="h4">2. Millers All Day</h3>
+          <p class="hcb-addr">120 King St, Lower King</p>
+          <p><a href="https://www.millersallday.com/" target="_blank" rel="noopener">Millers All Day</a> is the brunch-all-day answer for a group that sleeps in. Co-owner Greg Johnsman mills the Geechie Boy grits on Edisto Island, so the grits here are the real thing, and the bar is built for brunch cocktails. Its Lower King location puts the group a short walk from the Battery, White Point Garden and the shops on King Street afterward, and a second location on Maybank Highway on James Island is closer if you are staying near Folly Beach.</p>
+        </section>
 
-          <div class="col-md-6">
-            <article class="card h-100 hcb-card hcb-place">
-              <img src="/images/palmetto-breeze.png" class="hcb-place-img" alt="Palmetto Breeze sailing catamaran on Charleston Harbor" loading="lazy">
-              <div class="card-body">
-                <span class="badge rounded-pill text-bg-light mb-2">Mimosa brunch on the water</span>
-                <h3 class="h5 card-title">Palmetto Breeze Sunday Brunch Sail</h3>
-                <p class="hcb-addr mb-2">Shem Creek, Mount Pleasant</p>
-                <p class="card-text">Combine brunch and the harbor on the <a href="https://letsbatch.com/experiences/b6f43028-ba0c-4675-8625-72f62bd6132f" target="_blank" rel="noopener">Palmetto Breeze Sunday brunch sail</a>, a two-hour cruise on a 55-foot catamaran with light brunch bites and mimosas by the glass. It leaves from the Shem Creek boardwalk, between Water's Edge and Mount Pleasant Seafood, so you can keep the morning going at the creekside bars afterward. For a bigger boat day, see our <a href="boat-day.html">boat day guide</a>.</p>
-              </div>
-            </article>
-          </div>
+        <section class="hcb-pick">
+          <h3 class="h4">3. Sweet Palm Cafe</h3>
+          <p class="hcb-addr">471 King St, Upper King near Marion Square</p>
+          <p>For a lighter start before a boat or beach day, <a href="https://sweetpalmcafe.com/" target="_blank" rel="noopener">Sweet Palm Cafe</a> serves breakfast all day on Upper King, a short walk from Marion Square and the College of Charleston. The group can split pastries and cafe plates while everyone orders a signature latte, and the chicken caesar wrap that the Post and Courier singled out is an easy grab for the cooler. Send one person ahead with the <a href="https://www.toasttab.com/local/order/sweetpalmcoffee" target="_blank" rel="noopener">online order menu</a> so the coffee is waiting when the group walks in.</p>
+        </section>
 
-          <div class="col-md-6">
-            <article class="card h-100 hcb-card hcb-place">
-              <img src="/images/hibachi-chef.png" class="hcb-place-img" alt="Private hibachi chef cooking on a backyard grill for a bachelorette group in Charleston" loading="lazy">
-              <div class="card-body">
-                <span class="badge rounded-pill text-bg-light mb-2">Private chef at the rental</span>
-                <h3 class="h5 card-title">Hibachi &amp; Private Chef Bookings</h3>
-                <p class="hcb-addr mb-2">Comes to your Airbnb or rental house</p>
-                <p class="card-text">Skip the reservation and let the chef come to you. <a href="https://letsbatch.com/experiences/f6070c09-5cf2-49db-9b2d-05aadc302aba" target="_blank" rel="noopener">Hibachef</a> sets up a full hibachi grill in the backyard, patio or garage of your rental anywhere around Charleston and brings the food, the fire show and the sake toss, while your group covers tables, plates and BYOB. <a href="https://www.cozymeal.com/private-chef/37144/from-hibachi-to-plate" target="_blank" rel="noopener">Cozymeal's From Hibachi to Plate</a> sends a local hibachi chef to you as well. For a slower morning-after brunch at the house, <a href="https://www.foodfireknives.com/how-to-book-a-private-chef-for-your-bachelorette-party-in-charleston-sc" target="_blank" rel="noopener">Food Fire + Knives</a> books Charleston private chefs online and handles the cooking and cleanup.</p>
-              </div>
-            </article>
-          </div>
+        <section class="hcb-pick">
+          <h3 class="h4">4. Charleston Drag Brunch at Well Hung Vineyard</h3>
+          <p class="hcb-addr">49 S Market St, near the City Market</p>
+          <p>A show brunch turns the meal into the entertainment. <a href="https://www.eventbrite.com/o/69374696143" target="_blank" rel="noopener">Charleston Drag Brunch</a> runs on the last Saturday of each month at Well Hung Vineyard on Market Street, with a themed show, mimosas and plenty of bride call-outs. Tickets sell on Eventbrite, so book seats for the whole group at once. If your weekend misses the monthly date, Illusions runs a weekly drag queen brunch show in Charleston that you can also book online.</p>
+        </section>
 
-        </div>
-      </section>
+        <section class="hcb-pick">
+          <h3 class="h4">5. Palmetto Breeze Sunday Mimosa Brunch Sail</h3>
+          <p class="hcb-addr">Shem Creek boardwalk, Mount Pleasant</p>
+          <p>Combine brunch and the harbor on the <a href="https://palmettobreeze.com/" target="_blank" rel="noopener">Palmetto Breeze</a> Sunday mimosa sail, a two-hour cruise past Fort Sumter, the Ravenel Bridge and the USS Yorktown. Food comes with the ticket, catered by Water's Edge on Shem Creek with Lowcountry favorites like shrimp and grits and chicken and waffles, and mimosas are sold on board. Outside drinks are not allowed. The boat boards on the Shem Creek boardwalk between Water's Edge and Mount Pleasant Seafood, so the group can keep the day going at the creekside bars. For a bigger day on the water, see the <a href="boat-day.html">boat day guide</a>.</p>
+        </section>
 
-      <section class="row g-5 mb-5">
-        <div class="col-lg-7">
-          <h2 class="h3">Brunch booking tips</h2>
-          <p>Groups over eight should reserve two to four weeks ahead and ask about set menus, which make the bill easier to split. Sunday brunch fills up faster than Saturday in many spots, and some restaurants seat large parties only at specific times.</p>
-        </div>
-        <div class="col-lg-5">
-          <div class="hcb-note p-4">
-            <h3 class="h6 text-uppercase">Brunch day pairings</h3>
-            <ul class="mb-0 small">
-              <li>Brunch, then a Rainbow Row photo walk</li>
-              <li>Brunch, then a carriage tour</li>
-              <li>Brunch, then pool or beach time</li>
-              <li>Brunch, then King Street shopping</li>
-            </ul>
-          </div>
-        </div>
-      </section>
+        <h2 class="h3 mt-5">Private chef brunch at the rental</h2>
+        <p>The morning after the big night, bring brunch to the house instead. <a href="https://www.foodfireknives.com/how-to-book-a-private-chef-for-your-bachelorette-party-in-charleston-sc" target="_blank" rel="noopener">Food Fire + Knives</a> books Charleston private chefs who cook and clean up at your rental. For a dinner-style show later in the weekend, <a href="https://letsbatch.com/experiences/f6070c09-5cf2-49db-9b2d-05aadc302aba" target="_blank" rel="noopener">Hibachef</a> sets up a full hibachi grill in the backyard or patio, and <a href="https://www.cozymeal.com/private-chef/37144/from-hibachi-to-plate" target="_blank" rel="noopener">Cozymeal's From Hibachi to Plate</a> sends a local hibachi chef as well. Check the rental's rules on open flames before you book a grill. To turn the morning into a show, <a href="https://michaelatyourplace.com/" target="_blank" rel="noopener">Michael At Your Place</a> does private brunch shows at rentals downtown, in Mount Pleasant, Folly Beach and Isle of Palms.</p>
+
+        <h2 class="h3 mt-5">Booking brunch for a big group</h2>
+        <p>Groups over eight should reserve two to four weeks ahead and ask about a set menu, which keeps the bill easy to split. Sunday fills faster than Saturday at most downtown spots, and some kitchens seat large parties only at set times. If the first choice is full, <a href="https://www.babasoncannon.com/" target="_blank" rel="noopener">Babas on Cannon</a> suits a smaller, stylish group, and <a href="https://www.theobstinatedaughter.com/" target="_blank" rel="noopener">The Obstinate Daughter</a> on Sullivan's Island pairs well with a beach day. Plan the afternoon around brunch: a Rainbow Row photo walk, a carriage tour, King Street shopping or a few hours at the pool all fit, and the <a href="itinerary.html">three-day itinerary</a> shows where brunch lands in the weekend.</p>
+
+      </article>
 
       <section class="my-5">
         <h2 class="h4 mb-3">Keep planning</h2>

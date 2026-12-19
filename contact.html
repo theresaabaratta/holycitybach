@@ -26,33 +26,62 @@
   --hcb-marsh-dark:#22463c;
   --hcb-peach:#f2b8a0;
   --hcb-blush:#fbeee8;
-  --hcb-sand:#f7f3ec;
+  --hcb-line:#e5eae8;
+  --hcb-mist:#f3f7f5;
   --hcb-muted:#5d6a6b;
+  --hcb-dots:radial-gradient(rgba(242,184,160,.45) 1.2px,transparent 1.3px);
 }
 body{font-family:'Inter',system-ui,sans-serif;color:var(--hcb-ink);background:#fff;line-height:1.65}
 h1,h2,h3,.hcb-serif,.navbar-brand{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.01em}
 a{color:var(--hcb-marsh)}
 a:hover{color:var(--hcb-marsh-dark)}
-.hcb-nav{background:rgba(255,255,255,.96);border-bottom:1px solid #ece6dd;backdrop-filter:blur(6px)}
+.hcb-nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--hcb-line);backdrop-filter:blur(6px)}
 .hcb-nav .navbar-brand{color:var(--hcb-marsh);font-size:1.35rem}
 .hcb-nav .nav-link{color:var(--hcb-ink);font-weight:500;font-size:.95rem}
 .hcb-nav .nav-link.active,.hcb-nav .nav-link:hover{color:var(--hcb-marsh)}
-.hcb-hero{background:linear-gradient(135deg,var(--hcb-blush),var(--hcb-sand));border-bottom:1px solid #efe4d9}
-.hcb-hero-home{background:linear-gradient(135deg,#fbe3d8 0%,var(--hcb-sand) 55%,#e4efe9 100%)}
-.hcb-hero-home .py-5{padding-top:5rem!important;padding-bottom:5rem!important}
+/* Hero: no photo on this page, solid marsh-to-ink gradient */
+.hcb-hero{
+  background-color:var(--hcb-ink);
+  background-image:linear-gradient(120deg,var(--hcb-ink) 0%,var(--hcb-marsh-dark) 100%);
+  background-size:cover;
+  background-position:center;
+  color:#fff
+}
+.hcb-hero h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hcb-hero .lead{color:rgba(255,255,255,.92)}
+.hcb-hero .breadcrumb a{color:rgba(255,255,255,.85);text-decoration:none}
+.hcb-hero .breadcrumb a:hover{color:#fff;text-decoration:underline}
+.hcb-hero .breadcrumb-item.active{color:#fff}
+.hcb-hero .breadcrumb-item+.breadcrumb-item::before{color:rgba(255,255,255,.6)}
+.hcb-hero-img{width:100%;max-width:420px;aspect-ratio:4/3;object-fit:cover;border-radius:1rem;border:4px solid #fff;box-shadow:0 1rem 2rem rgba(0,0,0,.35)}
 .breadcrumb a{color:var(--hcb-muted);text-decoration:none}
-.hcb-card{border:1px solid #ece6dd;border-radius:1rem;overflow:hidden;transition:transform .15s,box-shadow .15s}
+
+/* Uniform, compact cards */
+.hcb-card{border:1px solid var(--hcb-line);border-radius:.85rem;overflow:hidden;transition:transform .15s,box-shadow .15s;max-width:340px;margin-inline:auto;width:100%}
+.hcb-card .card-body{padding:.9rem 1rem 1rem}
+.hcb-card h3{font-size:1.05rem;margin-bottom:.35rem}
+.hcb-card .card-text{font-size:.9rem;line-height:1.5;color:var(--hcb-muted);margin-bottom:.5rem}
+.hcb-card .badge{font-size:.7rem}
 .hcb-card:hover{transform:translateY(-3px);box-shadow:0 .75rem 1.5rem rgba(31,42,43,.08)}
+.hcb-card-img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#fff;display:block}
 .hcb-vibe{color:var(--hcb-ink)}
-.hcb-photo{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--hcb-peach),#e9d3c3 50%,#bcd3c8);color:#fff;font-size:2.75rem}
+.hcb-photo{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--hcb-peach),var(--hcb-marsh));color:#fff;font-size:2.75rem}
 .hcb-photo-lg{border-radius:1rem;font-size:4rem}
+
+/* Article sections */
+.hcb-article{max-width:760px}
+.hcb-article h2{margin-bottom:1rem}
+.hcb-article p{margin-bottom:1.1rem}
+.hcb-town-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:1rem;background:var(--hcb-mist);border:1px solid var(--hcb-line);display:block}
+.hcb-section-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:.85rem;background:var(--hcb-mist);border:1px solid var(--hcb-line);display:block;margin:0 0 1.25rem}
+
 .card-link{color:var(--hcb-marsh);font-weight:600;text-decoration:none}
-.hcb-note{background:var(--hcb-sand);border-radius:1rem;border:1px solid #ece6dd}
-.hcb-alert{background:var(--hcb-blush);border:1px solid #f0d3c6;color:var(--hcb-ink)}
+.hcb-note{background:#fff;border-radius:1rem;border:1px solid var(--hcb-line);border-left:4px solid var(--hcb-marsh)}
+.hcb-alert{background:#fff;background-image:var(--hcb-dots);background-size:16px 16px;border:1px solid #f0d3c6;color:var(--hcb-ink)}
 .hcb-cta{background:var(--hcb-marsh);color:#fff;border-radius:1rem;padding:2rem}
 .hcb-cta a{color:#fff;font-weight:600}
-.hcb-related{background:var(--hcb-sand);border:1px solid #ece6dd;border-radius:.75rem;padding:1rem 1.1rem;text-decoration:none;color:var(--hcb-ink);font-weight:600}
-.hcb-related:hover{background:var(--hcb-blush)}
+.hcb-related{background:#fff;border:1px solid var(--hcb-line);border-radius:.75rem;padding:1rem 1.1rem;text-decoration:none;color:var(--hcb-ink);font-weight:600}
+.hcb-related:hover{background:var(--hcb-mist)}
 .hcb-kicker{color:var(--hcb-marsh);letter-spacing:.06em}
 .hcb-day{background:var(--hcb-marsh);color:#fff;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:1.1rem}
 .hcb-time{min-width:3.5rem;font-weight:600;color:var(--hcb-marsh)}
@@ -65,6 +94,8 @@ a:hover{color:var(--hcb-marsh-dark)}
 .hcb-footer a{color:#fff;text-decoration:none}
 .hcb-footer a:hover{text-decoration:underline}
 .hcb-footer hr{border-color:#3a4748}
+  .hcb-form .form-control{border-color:var(--hcb-line)}
+.hcb-form .form-control:focus{border-color:var(--hcb-marsh);box-shadow:0 0 0 .2rem rgba(47,93,80,.15)}
   </style>
   <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -75,7 +106,7 @@ a:hover{color:var(--hcb-marsh-dark)}
       "description": "Contact Holy City Bach with corrections, suggestions or questions about planning a Charleston bachelorette weekend.",
       "url": "https://holycitybach.com/contact.html",
       "datePublished": "2026-10-10",
-      "dateModified": "2026-10-10",
+      "dateModified": "2026-12-18",
       "author": {
         "@type": "Organization",
         "name": "Holy City Bach"
@@ -141,6 +172,7 @@ a:hover{color:var(--hcb-marsh-dark)}
 
       <section class="row g-5">
         <div class="col-lg-7">
+          <p>Holy City Bach is an independent guide to planning a <a href="index.html">Charleston bachelorette party</a>. Use the form to send corrections, suggest a local spot or ask a planning question, and we usually reply within a few days.</p>
           <!-- Swap action for your form endpoint (Formspree, Netlify Forms, etc.) -->
           <form action="#" method="post" class="hcb-form">
             <div class="mb-3">
@@ -161,7 +193,9 @@ a:hover{color:var(--hcb-marsh-dark)}
         <div class="col-lg-5">
           <div class="hcb-note p-4">
             <h2 class="h5">Email</h2>
-            <p class="mb-0"><a href="mailto:hello@holycitybach.com">hello@holycitybach.com</a></p>
+            <p><a href="mailto:hello@holycitybach.com">hello@holycitybach.com</a></p>
+            <h2 class="h5 mt-4">Booking something?</h2>
+            <p class="mb-0 small">We do not take bookings. Reserve boats, tables and entertainment directly with each business through the links in our <a href="boat-day.html">boat day</a>, <a href="brunch.html">brunch</a> and <a href="beaches.html">beach</a> guides.</p>
           </div>
         </div>
       </section>
