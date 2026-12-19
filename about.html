@@ -26,33 +26,59 @@
   --hcb-marsh-dark:#22463c;
   --hcb-peach:#f2b8a0;
   --hcb-blush:#fbeee8;
-  --hcb-sand:#f7f3ec;
+  --hcb-line:#e5eae8;
+  --hcb-mist:#f3f7f5;
   --hcb-muted:#5d6a6b;
+  --hcb-dots:radial-gradient(rgba(242,184,160,.45) 1.2px,transparent 1.3px);
 }
 body{font-family:'Inter',system-ui,sans-serif;color:var(--hcb-ink);background:#fff;line-height:1.65}
 h1,h2,h3,.hcb-serif,.navbar-brand{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.01em}
 a{color:var(--hcb-marsh)}
 a:hover{color:var(--hcb-marsh-dark)}
-.hcb-nav{background:rgba(255,255,255,.96);border-bottom:1px solid #ece6dd;backdrop-filter:blur(6px)}
+.hcb-nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--hcb-line);backdrop-filter:blur(6px)}
 .hcb-nav .navbar-brand{color:var(--hcb-marsh);font-size:1.35rem}
 .hcb-nav .nav-link{color:var(--hcb-ink);font-weight:500;font-size:.95rem}
 .hcb-nav .nav-link.active,.hcb-nav .nav-link:hover{color:var(--hcb-marsh)}
-.hcb-hero{background:linear-gradient(135deg,var(--hcb-blush),var(--hcb-sand));border-bottom:1px solid #efe4d9}
-.hcb-hero-home{background:linear-gradient(135deg,#fbe3d8 0%,var(--hcb-sand) 55%,#e4efe9 100%)}
-.hcb-hero-home .py-5{padding-top:5rem!important;padding-bottom:5rem!important}
+/* Photo hero: background photo behind a dark overlay, text on top */
+.hcb-hero{
+  background-color:var(--hcb-ink);
+  background-image:
+    linear-gradient(100deg,rgba(31,42,43,.82) 0%,rgba(31,42,43,.6) 50%,rgba(31,42,43,.35) 100%),
+    url("/images/stay-downtown.png");
+  background-size:cover;
+  background-position:center;
+  color:#fff
+}
+.hcb-hero h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hcb-hero .lead{color:rgba(255,255,255,.92)}
+.hcb-hero .breadcrumb a{color:rgba(255,255,255,.85);text-decoration:none}
+.hcb-hero .breadcrumb a:hover{color:#fff;text-decoration:underline}
+.hcb-hero .breadcrumb-item.active{color:#fff}
+.hcb-hero .breadcrumb-item+.breadcrumb-item::before{color:rgba(255,255,255,.6)}
+.hcb-hero-img{width:100%;max-width:420px;aspect-ratio:4/3;object-fit:cover;border-radius:1rem;border:4px solid #fff;box-shadow:0 1rem 2rem rgba(0,0,0,.35)}
 .breadcrumb a{color:var(--hcb-muted);text-decoration:none}
-.hcb-card{border:1px solid #ece6dd;border-radius:1rem;overflow:hidden;transition:transform .15s,box-shadow .15s}
+
+/* Uniform, compact cards */
+.hcb-card{border:1px solid var(--hcb-line);border-radius:.85rem;overflow:hidden;transition:transform .15s,box-shadow .15s}
 .hcb-card:hover{transform:translateY(-3px);box-shadow:0 .75rem 1.5rem rgba(31,42,43,.08)}
+.hcb-card-img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#fff;display:block}
 .hcb-vibe{color:var(--hcb-ink)}
-.hcb-photo{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--hcb-peach),#e9d3c3 50%,#bcd3c8);color:#fff;font-size:2.75rem}
+.hcb-photo{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--hcb-peach),var(--hcb-marsh));color:#fff;font-size:2.75rem}
 .hcb-photo-lg{border-radius:1rem;font-size:4rem}
+
+/* Article sections */
+.hcb-article{max-width:760px}
+.hcb-article h2{margin-bottom:1rem}
+.hcb-article p{margin-bottom:1.1rem}
+.hcb-section-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:.85rem;background:var(--hcb-mist);border:1px solid var(--hcb-line);display:block;margin:0 0 1.25rem}
+
 .card-link{color:var(--hcb-marsh);font-weight:600;text-decoration:none}
-.hcb-note{background:var(--hcb-sand);border-radius:1rem;border:1px solid #ece6dd}
-.hcb-alert{background:var(--hcb-blush);border:1px solid #f0d3c6;color:var(--hcb-ink)}
+.hcb-note{background:#fff;border-radius:1rem;border:1px solid var(--hcb-line);border-left:4px solid var(--hcb-marsh)}
+.hcb-alert{background:#fff;background-image:var(--hcb-dots);background-size:16px 16px;border:1px solid #f0d3c6;color:var(--hcb-ink)}
 .hcb-cta{background:var(--hcb-marsh);color:#fff;border-radius:1rem;padding:2rem}
 .hcb-cta a{color:#fff;font-weight:600}
-.hcb-related{background:var(--hcb-sand);border:1px solid #ece6dd;border-radius:.75rem;padding:1rem 1.1rem;text-decoration:none;color:var(--hcb-ink);font-weight:600}
-.hcb-related:hover{background:var(--hcb-blush)}
+.hcb-related{background:#fff;border:1px solid var(--hcb-line);border-radius:.75rem;padding:1rem 1.1rem;text-decoration:none;color:var(--hcb-ink);font-weight:600}
+.hcb-related:hover{background:var(--hcb-mist)}
 .hcb-kicker{color:var(--hcb-marsh);letter-spacing:.06em}
 .hcb-day{background:var(--hcb-marsh);color:#fff;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:1.1rem}
 .hcb-time{min-width:3.5rem;font-weight:600;color:var(--hcb-marsh)}
@@ -139,7 +165,7 @@ a:hover{color:var(--hcb-marsh-dark)}
 
   <main id="main" class="container py-5">
 
-      <section class="col-lg-8">
+      <section class="hcb-article">
         <p>Holy City Bach collects ideas, itineraries and practical planning notes for groups celebrating in Charleston. The goal is simple: help the maid of honor or planner put together a weekend the bride will remember, without spending weeks on research.</p>
         <p>We cover the things groups ask about most: boat days, beach towns, brunch, nightlife and how to fit it all into two or three days.</p>
         <h2 class="h4 mt-5">Independent</h2>

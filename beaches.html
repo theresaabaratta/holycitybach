@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Charleston Beach Bachelorette: Folly, Isle of Palms & Sullivan's | Holy City Bach</title>
-  <meta name="description" content="Compare Folly Beach, Isle of Palms and Sullivan&#x27;s Island for a Charleston beach bachelorette, with what to do, where to eat and when to go.">
+  <title>Charleston Beach Bachelorette Guide: Folly Beach vs Isle of Palms | Holy City Bach</title>
+  <meta name="description" content="Plan a Charleston beach bachelorette day on Folly Beach, Isle of Palms or Sullivan&#x27;s Island: group beach rules, surf lessons, beach setups, rooftop bars and where to eat.">
   <link rel="canonical" href="https://holycitybach.com/beaches.html">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Charleston Beach Bachelorette: Folly, Isle of Palms &amp; Sullivan&#x27;s | Holy City Bach">
-  <meta property="og:description" content="Compare Folly Beach, Isle of Palms and Sullivan&#x27;s Island for a Charleston beach bachelorette, with what to do, where to eat and when to go.">
+  <meta property="og:title" content="Charleston Beach Bachelorette Guide: Folly Beach vs Isle of Palms | Holy City Bach">
+  <meta property="og:description" content="Plan a Charleston beach bachelorette day on Folly Beach, Isle of Palms or Sullivan&#x27;s Island: group beach rules, surf lessons, beach setups, rooftop bars and where to eat.">
   <meta property="og:url" content="https://holycitybach.com/beaches.html">
   <meta property="og:site_name" content="Holy City Bach">
   <meta name="twitter:card" content="summary_large_image">
@@ -26,33 +26,64 @@
   --hcb-marsh-dark:#22463c;
   --hcb-peach:#f2b8a0;
   --hcb-blush:#fbeee8;
-  --hcb-sand:#f7f3ec;
+  --hcb-line:#e5eae8;
+  --hcb-mist:#f3f7f5;
   --hcb-muted:#5d6a6b;
+  --hcb-dots:radial-gradient(rgba(242,184,160,.45) 1.2px,transparent 1.3px);
 }
 body{font-family:'Inter',system-ui,sans-serif;color:var(--hcb-ink);background:#fff;line-height:1.65}
 h1,h2,h3,.hcb-serif,.navbar-brand{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.01em}
 a{color:var(--hcb-marsh)}
 a:hover{color:var(--hcb-marsh-dark)}
-.hcb-nav{background:rgba(255,255,255,.96);border-bottom:1px solid #ece6dd;backdrop-filter:blur(6px)}
+.hcb-nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--hcb-line);backdrop-filter:blur(6px)}
 .hcb-nav .navbar-brand{color:var(--hcb-marsh);font-size:1.35rem}
 .hcb-nav .nav-link{color:var(--hcb-ink);font-weight:500;font-size:.95rem}
 .hcb-nav .nav-link.active,.hcb-nav .nav-link:hover{color:var(--hcb-marsh)}
-.hcb-hero{background:linear-gradient(135deg,var(--hcb-blush),var(--hcb-sand));border-bottom:1px solid #efe4d9}
-.hcb-hero-home{background:linear-gradient(135deg,#fbe3d8 0%,var(--hcb-sand) 55%,#e4efe9 100%)}
-.hcb-hero-home .py-5{padding-top:5rem!important;padding-bottom:5rem!important}
+/* Photo hero: background photo behind a dark overlay, text on top */
+.hcb-hero{
+  background-color:var(--hcb-ink);
+  background-image:
+    linear-gradient(100deg,rgba(31,42,43,.82) 0%,rgba(31,42,43,.6) 50%,rgba(31,42,43,.35) 100%),
+    url("/images/bachelorette8.png");
+  background-size:cover;
+  background-position:center;
+  color:#fff
+}
+.hcb-hero h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hcb-hero .lead{color:rgba(255,255,255,.92)}
+.hcb-hero .breadcrumb a{color:rgba(255,255,255,.85);text-decoration:none}
+.hcb-hero .breadcrumb a:hover{color:#fff;text-decoration:underline}
+.hcb-hero .breadcrumb-item.active{color:#fff}
+.hcb-hero .breadcrumb-item+.breadcrumb-item::before{color:rgba(255,255,255,.6)}
+.hcb-hero-img{width:100%;max-width:420px;aspect-ratio:4/3;object-fit:cover;border-radius:1rem;border:4px solid #fff;box-shadow:0 1rem 2rem rgba(0,0,0,.35)}
 .breadcrumb a{color:var(--hcb-muted);text-decoration:none}
-.hcb-card{border:1px solid #ece6dd;border-radius:1rem;overflow:hidden;transition:transform .15s,box-shadow .15s}
+
+/* Uniform, compact cards */
+.hcb-card{border:1px solid var(--hcb-line);border-radius:.85rem;overflow:hidden;transition:transform .15s,box-shadow .15s;max-width:340px;margin-inline:auto;width:100%}
+.hcb-card .card-body{padding:.9rem 1rem 1rem}
+.hcb-card h3{font-size:1.05rem;margin-bottom:.35rem}
+.hcb-card .card-text{font-size:.9rem;line-height:1.5;color:var(--hcb-muted);margin-bottom:.5rem}
+.hcb-card .badge{font-size:.7rem}
 .hcb-card:hover{transform:translateY(-3px);box-shadow:0 .75rem 1.5rem rgba(31,42,43,.08)}
+.hcb-card-img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#fff;display:block}
 .hcb-vibe{color:var(--hcb-ink)}
-.hcb-photo{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--hcb-peach),#e9d3c3 50%,#bcd3c8);color:#fff;font-size:2.75rem}
+.hcb-photo{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--hcb-peach),var(--hcb-marsh));color:#fff;font-size:2.75rem}
 .hcb-photo-lg{border-radius:1rem;font-size:4rem}
+
+/* Article sections */
+.hcb-article{max-width:760px}
+.hcb-article h2{margin-bottom:1rem}
+.hcb-article p{margin-bottom:1.1rem}
+.hcb-town-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:1rem;background:var(--hcb-mist);border:1px solid var(--hcb-line);display:block}
+.hcb-section-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:.85rem;background:var(--hcb-mist);border:1px solid var(--hcb-line);display:block;margin:0 0 1.25rem}
+
 .card-link{color:var(--hcb-marsh);font-weight:600;text-decoration:none}
-.hcb-note{background:var(--hcb-sand);border-radius:1rem;border:1px solid #ece6dd}
-.hcb-alert{background:var(--hcb-blush);border:1px solid #f0d3c6;color:var(--hcb-ink)}
+.hcb-note{background:#fff;border-radius:1rem;border:1px solid var(--hcb-line);border-left:4px solid var(--hcb-marsh)}
+.hcb-alert{background:#fff;background-image:var(--hcb-dots);background-size:16px 16px;border:1px solid #f0d3c6;color:var(--hcb-ink)}
 .hcb-cta{background:var(--hcb-marsh);color:#fff;border-radius:1rem;padding:2rem}
 .hcb-cta a{color:#fff;font-weight:600}
-.hcb-related{background:var(--hcb-sand);border:1px solid #ece6dd;border-radius:.75rem;padding:1rem 1.1rem;text-decoration:none;color:var(--hcb-ink);font-weight:600}
-.hcb-related:hover{background:var(--hcb-blush)}
+.hcb-related{background:#fff;border:1px solid var(--hcb-line);border-radius:.75rem;padding:1rem 1.1rem;text-decoration:none;color:var(--hcb-ink);font-weight:600}
+.hcb-related:hover{background:var(--hcb-mist)}
 .hcb-kicker{color:var(--hcb-marsh);letter-spacing:.06em}
 .hcb-day{background:var(--hcb-marsh);color:#fff;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:1.1rem}
 .hcb-time{min-width:3.5rem;font-weight:600;color:var(--hcb-marsh)}
@@ -71,11 +102,11 @@ a:hover{color:var(--hcb-marsh-dark)}
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Charleston Beach Bachelorette Guide",
-      "description": "Compare Folly Beach, Isle of Palms and Sullivan's Island for a Charleston beach bachelorette, with what to do, where to eat and when to go.",
+      "headline": "Charleston Beach Bachelorette Guide: Folly Beach vs Isle of Palms",
+      "description": "Plan a Charleston beach bachelorette day on Folly Beach, Isle of Palms or Sullivan's Island: group beach rules, surf lessons, beach setups, rooftop bars and where to eat.",
       "url": "https://holycitybach.com/beaches.html",
       "datePublished": "2026-10-10",
-      "dateModified": "2026-10-10",
+      "dateModified": "2026-12-18",
       "author": {
         "@type": "Organization",
         "name": "Holy City Bach"
@@ -132,128 +163,61 @@ a:hover{color:var(--hcb-marsh-dark)}
       </nav>
       <div class="py-5">
         <h1 class="display-5">Charleston Beach Bachelorette Guide</h1>
-        <p class="lead col-lg-8">Three beach towns, three different moods. Here is how Folly Beach, Isle of Palms and Sullivan's Island stack up for a bachelorette group.</p>
+        <p class="lead col-lg-8">Folly Beach, Isle of Palms and Sullivan's Island each give a bachelorette group a different kind of beach day. Here is how they compare, what to book and the rules to know before you pack the cooler.</p>
       </div>
     </div>
   </header>
 
   <main id="main" class="container py-5">
 
-      <section class="mb-5">
-        <p>Every Charleston beach is within about thirty minutes of downtown, so you can stay on the peninsula and still get a full beach day. Or base the whole trip at the beach and head downtown for one big night. Either way, pick the beach that matches the group.</p>
-        <div class="alert hcb-alert small mt-4"><i class="bi bi-info-circle"></i> Local beaches restrict alcohol, glass and some other items on the sand. Check each town's current rules before you pack.</div>
+      <section class="mb-5 hcb-article">
+        <p>A beach day is one of the easiest anchors for a <a href="index.html">Charleston bachelorette party</a>. All three beach towns sit roughly 20 to 30 minutes from downtown, so you can stay on the peninsula and still get a full day on the sand, or rent a beach house and head into the city for one big night on King Street. The right pick depends on the group: Folly is the social one, Isle of Palms has the big rental houses and the resort feel, and Sullivan's Island is the quiet, food-first option for a recovery day.</p>
+        <p>Plan the beach for the morning in summer. Afternoon heat and pop-up thunderstorms are common from June through August, and an early start gets you parking before the lots fill. Spring and early fall are the sweet spot, with warm water and smaller crowds.</p>
+        <div class="alert hcb-alert small mt-4"><i class="bi bi-info-circle"></i> <strong>Group beach rules:</strong> alcohol and glass are banned on the sand at <a href="https://www.cityoffollybeach.com/" target="_blank" rel="noopener">Folly Beach</a>, <a href="https://www.iop.net/" target="_blank" rel="noopener">Isle of Palms</a> and <a href="https://sullivansisland.sc.gov/" target="_blank" rel="noopener">Sullivan's Island</a>, and fines can top $1,000. Folly requires a city permit for groups over 25 people, Isle of Palms for gatherings of 50 or more, and Sullivan's bans commercial activity on the beach, including hired photographers. Rules change, so check each town's site before you go.</div>
       </section>
 
       <section class="mb-5" id="folly">
         <div class="row g-5 align-items-center">
-          <div class="col-lg-5"><div class="hcb-photo hcb-photo-lg"><i class="bi bi-surfboard"></i></div></div>
+          <div class="col-lg-5"><img src="/images/stay-folly-beach.png" class="hcb-town-img" alt="Folly Beach Pier and shoreline" loading="lazy"></div>
           <div class="col-lg-7">
-            <h2 class="h3">Folly Beach</h2>
+            <h2 class="h3">Folly Beach bachelorette day</h2>
             <p class="text-uppercase small fw-semibold hcb-kicker">Laid-back, surfy, walkable</p>
-            <p>Folly is the most social of the three. Center Street has casual bars and tacos steps from the sand, the pier makes a great sunset spot, and surf lessons give the group something to do together. The Morris Island Lighthouse view at the north end is worth the short walk.</p>
+            <p>Folly is the most social of the three and the easiest to do without a car once you are there. Center Street runs straight to the pier, so the group can walk from the sand to lunch at <a href="https://www.ritasseasidegrille.com/" target="_blank" rel="noopener">Rita's Seaside Grille</a> and then up to the rooftop bar at <a href="https://www.tacoboy.net/" target="_blank" rel="noopener">Taco Boy</a> on East Ashley Avenue for frozen margaritas. Start the morning with breakfast at <a href="https://lostdogfollybeach.com/" target="_blank" rel="noopener">Lost Dog Cafe</a> on West Huron Avenue.</p>
+            <p>For a group activity, book a private lesson with <a href="https://islasurfschool-charleston.com/" target="_blank" rel="noopener">Isla Surf School</a>, which runs group and party lessons on the island, and grab sunscreen or a souvenir at <a href="https://www.mckevlins.com/" target="_blank" rel="noopener">McKevlin's Surf Shop</a>, one of the oldest surf shops in the country. The Folly Beach Pier is the classic sunset spot, and the walk out to the Morris Island Lighthouse view at the north end of the island makes a good group photo stop. Beach house rentals line East and West Ashley and Arctic Avenue, so it is easy to base the whole weekend here.</p>
           </div>
         </div>
       </section>
 
       <section class="mb-5" id="isle-of-palms">
         <div class="row g-5 align-items-center flex-lg-row-reverse">
-          <div class="col-lg-5"><div class="hcb-photo hcb-photo-lg"><i class="bi bi-house-door"></i></div></div>
+          <div class="col-lg-5"><img src="/images/airbnb-isle-of-palms.png" class="hcb-town-img" alt="Beach houses on Isle of Palms" loading="lazy"></div>
           <div class="col-lg-7">
-            <h2 class="h3">Isle of Palms</h2>
+            <h2 class="h3">Isle of Palms bachelorette weekend</h2>
             <p class="text-uppercase small fw-semibold hcb-kicker">Big rentals, wide beach, resort feel</p>
-            <p>Isle of Palms has the large beach houses that fit bigger groups, a wide flat beach and Front Beach for drinks and food. Wild Dunes adds a resort option. It also sits right next to Mount Pleasant, so a side trip to Shem Creek for dinner is easy.</p>
+            <p>Isle of Palms has the large oceanfront houses that sleep bigger groups, plus a wide, flat beach with room to spread out. Front Beach is the hub: <a href="https://www.the-windjammer.com/" target="_blank" rel="noopener">The Windjammer</a> has been the island's live music bar on the sand since 1972, and Coconut Joe's next door has a rooftop deck over the ocean. For a dressier stay, <a href="https://wilddunes.com/" target="_blank" rel="noopener">Wild Dunes Resort</a> on the north end has its own pools and golf.</p>
+            <p>The island connects straight to Mount Pleasant, so dinner at <a href="https://www.morgancreekgrill.com/" target="_blank" rel="noopener">Morgan Creek Grill</a> on the marina or a quick ride to Shem Creek's dockside seafood spots keeps the evening close. Isle of Palms also bans single-use plastic bags, straws and foam coolers on the beach, so pack reusable cups.</p>
           </div>
         </div>
       </section>
 
       <section class="mb-5" id="sullivans-island">
         <div class="row g-5 align-items-center">
-          <div class="col-lg-5"><div class="hcb-photo hcb-photo-lg"><i class="bi bi-flower3"></i></div></div>
           <div class="col-lg-7">
-            <h2 class="h3">Sullivan's Island</h2>
+            <h2 class="h3">Sullivan's Island for a slow beach day</h2>
             <p class="text-uppercase small fw-semibold hcb-kicker">Quiet, scenic, food-focused</p>
-            <p>Sullivan's is the calm one. A small strip of restaurants on Middle Street, uncrowded sand and historic Fort Moultrie make it a good pick for a recovery day or a relaxed lunch.</p>
+            <p>Sullivan's is the calm one and works best as a recovery day after a big night. The beach is uncrowded and there are no high-rise hotels, and almost everything happens on a few blocks of Middle Street. Burgers at <a href="https://www.poestavern.com/" target="_blank" rel="noopener">Poe's Tavern</a> are the near-required stop, <a href="https://www.hometeambbq.com/" target="_blank" rel="noopener">Home Team BBQ</a> across the street has a covered porch and live music, and <a href="https://www.theobstinatedaughter.com/" target="_blank" rel="noopener">The Obstinate Daughter</a> is the pick for a sit-down group lunch.</p>
+            <p>History fans can walk through <a href="https://www.nps.gov/fosu/" target="_blank" rel="noopener">Fort Moultrie</a> near the south end. Keep in mind that the town bans commercial activity on the beach, including professional photo shoots, so book any group photographer for Folly instead.</p>
           </div>
         </div>
       </section>
 
-      <section class="mb-5">
-        <h2 class="h3 mb-4">Beach day ideas</h2>
-        <div class="row g-4">
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Group Surf Lesson"> -->
-            <div class="hcb-photo"><i class="bi bi-water"></i></div>
-            <div class="card-body">
-              
-              <h3 class="h5 card-title">Group Surf Lesson</h3>
-              <p class="card-text">Beginner-friendly lessons are common on Folly. Book a private session for the group.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Beach Setup Service"> -->
-            <div class="hcb-photo"><i class="bi bi-basket"></i></div>
-            <div class="card-body">
-              
-              <h3 class="h5 card-title">Beach Setup Service</h3>
-              <p class="card-text">Chairs, umbrellas and a styled picnic waiting when you arrive.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Sunset on the Pier"> -->
-            <div class="hcb-photo"><i class="bi bi-sunset-fill"></i></div>
-            <div class="card-body">
-              <span class="badge rounded-pill text-bg-light mb-2">Free</span>
-              <h3 class="h5 card-title">Sunset on the Pier</h3>
-              <p class="card-text">Folly's pier is one of the best sunset spots in the area.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Beach Cruiser Rentals"> -->
-            <div class="hcb-photo"><i class="bi bi-bicycle"></i></div>
-            <div class="card-body">
-              
-              <h3 class="h5 card-title">Beach Cruiser Rentals</h3>
-              <p class="card-text">Ride the island at your own pace between beach and lunch.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Golden Hour Photoshoot"> -->
-            <div class="hcb-photo"><i class="bi bi-camera-reels"></i></div>
-            <div class="card-body">
-              
-              <h3 class="h5 card-title">Golden Hour Photoshoot</h3>
-              <p class="card-text">Book a local photographer for matching-outfit beach photos.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <article class="card h-100 hcb-card">
-            <!-- Replace .hcb-photo with <img src="img/..." class="card-img-top" alt="Shem Creek Dinner"> -->
-            <div class="hcb-photo"><i class="bi bi-fork-knife"></i></div>
-            <div class="card-body">
-              
-              <h3 class="h5 card-title">Shem Creek Dinner</h3>
-              <p class="card-text">Pair an Isle of Palms day with dockside seafood in Mount Pleasant.</p>
-              <a href="#" class="stretched-link card-link">Details</a>
-            </div>
-          </article>
-        </div></div>
+      <section class="mb-5 hcb-article">
+        <h2 class="h3">Folly Beach vs Isle of Palms for a bachelorette group</h2>
+        <p>Most groups end up choosing between these two. Pick Folly if the group wants to walk to bars and restaurants from the beach, try a surf lesson and keep the weekend casual. Pick Isle of Palms if you need one big house for ten or more people, want a quieter beach during the day and plan to spend nights at the rental or on Front Beach. Folly is a little closer to downtown Charleston, while Isle of Palms is the easier base if your boat day leaves from Shem Creek.</p>
+        <p>Whichever you choose, set up one shared beach day rather than splitting the group. Book a chair and umbrella setup the day before through a local rental company such as the Folly Beach Chair Company, bring a soft-sided cooler with canned mocktails, seltzers and water, and plan lunch at a beach bar instead of packing a full picnic. Rideshare pickups get slow at the beaches on summer evenings, so set a time to head back before sunset if you have dinner plans downtown.</p>
       </section>
 
+      
       <section class="my-5">
         <h2 class="h4 mb-3">Keep planning</h2>
         <div class="row g-3"><div class="col-sm-6 col-lg-3"><a class="hcb-related d-block h-100" href="things-to-do.html">Things To Do<i class="bi bi-chevron-right float-end"></i></a></div><div class="col-sm-6 col-lg-3"><a class="hcb-related d-block h-100" href="boat-day.html">Boat Day<i class="bi bi-chevron-right float-end"></i></a></div><div class="col-sm-6 col-lg-3"><a class="hcb-related d-block h-100" href="nightlife.html">Nightlife<i class="bi bi-chevron-right float-end"></i></a></div><div class="col-sm-6 col-lg-3"><a class="hcb-related d-block h-100" href="brunch.html">Brunch<i class="bi bi-chevron-right float-end"></i></a></div></div>
